@@ -1,0 +1,8 @@
+{
+  "name": "regman-bio",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npx serve . -p 3000",
+    "serve": "npx serve . -p 3000"
+  }
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ll4rp's - profile</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <!-- Background Video -->
+    <div class="video-backdrop">
+        <video id="background-video" class="background-video" autoplay loop playsinline muted preload="auto">
+            <source src="./assets/background-video.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="unmute-prompt" id="unmute-prompt">Tap to unmute</div>
+
+    <!-- Stars with Constellations -->
+    <div class="stars" id="stars"></div>
+
+    <div class="profile-container">
+        <!-- Hero Island -->
+        <div class="hero-island">
+            <div class="hero-content">
+                <div class="avatar-container">
+                    <img src="https://files.catbox.moe/vhm3hp.gif" alt="Profile" class="avatar" id="discord-avatar">
+                    <div class="status-indicator" id="status-indicator"></div>
+                </div>
+                
+                <div class="hero-info">
+                    <h1 class="profile-name" id="discord-username">ll4rp</h1>
+                    <p class="profile-username" id="discord-tag">@ll4rp</p>
+                    <div class="profile-badges">
+                        <span class="badge badge-dev">C++ Dev</span>
+                    </div>
+                    <p class="profile-bio" id="discord-status"></p>
+                </div>
+
+                <!-- Lyrics Display on Hero -->
+                <div class="hero-quote">
+                    <div id="current-lyric">
+                        <p class="hero-quote-text no-glow">No Active Song Playing Right Now</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Control Center Grid -->
+        <div class="control-center">
+            <!-- Communities Island -->
+            <div class="island island-communities">
+                <h2 class="island-title">Communities</h2>
+                <div class="servers-grid" id="servers-grid">
+                    <!-- Servers will be loaded dynamically -->
+                    <div class="server-card-loading">
+                        <div class="loading-spinner"></div>
+                        <span>Loading servers...</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Music Player Island -->
+            <div class="island island-music">
+                <h2 class="island-title">Now Playing</h2>
+                <div class="music-player">
+                    <div class="album-art" id="album-art">
+                        <div class="album-art-placeholder">🎵</div>
+                    </div>
+                    <div class="track-info">
+                        <div class="track-name" id="track-name">Not Playing</div>
+                        <div class="track-artist" id="track-artist">Connect Spotify to Discord</div>
+                    </div>
+                    <div class="progress-container" id="progress-container" style="display: none;">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                        <div class="progress-time">
+                            <span id="current-time">0:00</span>
+                            <span id="total-time">0:00</span>
+                        </div>
+                    </div>
+                    <div class="spotify-status" id="spotify-status">Checking...</div>
+                </div>
+            </div>
+
+            <!-- Clock Widget -->
+            <div class="island island-clock">
+                <div class="clock-widget">
+                    <div class="clock-time" id="clock-time">00:00:00</div>
+                    <div class="clock-timezone">EST • New York</div>
+                    <div class="visitor-count" id="visitor-count">
+                        <span id="visitor-number">—</span> visitors
+                    </div>
+                </div>
+            </div>
+
+            <!-- Activity Feed -->
+            <div class="island island-activity">
+                <h2 class="island-title">Activity</h2>
+                <div class="activity-list" id="activity-list">
+                    <div class="activity-item">
+                        <span class="activity-icon">📡</span>
+                        <span>Loading activity...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
